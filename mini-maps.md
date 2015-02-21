@@ -14,9 +14,10 @@ required software:
  * Bulk Rename Utility
  
  ----------------------------------------------------------------------------------------------------------------------
+Using Draenor as example
 ----------------------------------------------------------------------------------------------------------------------
 
-After downloading Anthony's toolbox Draenor map patch, rename it to patch-4 and save it to your "c:/world of warcraft WotlK/data/" folder.
+rename your Draenor custom-map-patch to patch-4 and save it to your "c:/world of warcraft WotlK/data/" folder.
 
  * create a folder named C:/WotlK/
 

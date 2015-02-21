@@ -16,6 +16,17 @@ required software:
  * dbc->cvs->dbc converter
  
 ----------------------------------------------------------------------------------------------------------------------
+
+Using Draenor as an example.
+
+Before:
+
+![](http://i.imgur.com/glh46oi.png)
+
+After:
+
+![](http://i.imgur.com/hKXFrXq.png)
+
 ----------------------------------------------------------------------------------------------------------------------
 Rename your custom map patch to patch-4 and save to c:/world of warcraft/data/ folder.
 open c:/world of warcraft/data/patch-4 and create a folder named "DBFilesClient" 

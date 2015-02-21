@@ -22,3 +22,12 @@ required software:
 FOR Educational Purposes ONLY.
 ----------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------
+
+starting with this:
+ * ![](http://i.imgur.com/HERmqtu.png)
+
+Step 1 adding mini-maps:
+ * ![](http://i.imgur.com/glh46oi.png)
+
+Step 2 adding mini-map names:
+ * ![](http://i.imgur.com/hKXFrXq.png)

@@ -34,7 +34,7 @@ rename your Draenor custom-map-patch to patch-4 and save it to your "c:/world of
 ----------------------------------------------------------------------------------------------------------------------
 
 open patch-3.mpq with mpqeditor:
- * C:/world of warcraft/data/patch-3.mpq
+ * C:/world of warcraft WotlK/data/patch-3.mpq
 
 navigate:
  * Textures/Minimap/
@@ -112,7 +112,7 @@ and copy all lines (Ctrl+C)
 
 now copy ALL minimaps blp files form C:/WotLK/WORLD/Minimaps/Draenor/ and save with md5translate.TRS file in C:/WotLK/Texture/Minimaps/.
 
-now add the 2 folders in "C:/WotLK/" (DBFilesClient, Textures and WORLD) to the patch patch-4.mpq in your C:/world of warcraft/data/ folder.
+now add the 2 folders in "C:/WotLK/" (DBFilesClient, Textures and WORLD) to the patch patch-4.mpq in your C:/world of warcraft WotlK/data/ folder.
 
 close the patch-4.mpq
 

@@ -9,7 +9,7 @@ required software:
  
  * CASCExplorer -> https://github.com/WoW-Tools/CASCExplorer/releases
  
- * MS excel
+ * MS Excel
  
  * MS Notepad or Notepad++ -> http://notepad-plus-plus.org/
  

@@ -13,9 +13,7 @@ required software:
  
  * Bulk Rename Utility
  
- * Anthony'sToolbox Draenor patch -> http://adf.ly/w9AwQ . Private request me for non AdF.ly link.
- 
-----------------------------------------------------------------------------------------------------------------------
+ ----------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------
 
 After downloading Anthony's toolbox Draenor map patch, rename it to patch-4 and save it to your "c:/world of warcraft WotlK/data/" folder.

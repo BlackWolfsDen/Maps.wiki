@@ -63,7 +63,7 @@ open C:/WotLK/World/minimaps/md5translate.trs with note pad.
 go to folder C:/WotLK/World/minimaps/.
  * open command prompt in same folder and type "dir /a-d /b /s > z1.txt
  * a new file will appear z1.txt
- * copy ALL .blp files to C:/WotLK/Textures/minimap/
+ * copy ALL C:/WotLK/World/minimaps/*.blp files to C:/WotLK/Textures/minimap/
 
 open file z1.txt
  * delete first useless data lines.

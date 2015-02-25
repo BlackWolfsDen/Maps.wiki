@@ -69,42 +69,28 @@ open file z1.txt
  * delete first useless data lines.
  * use  ctrl+H Replace "x:\xxx\xxx\xxx\" `long folder address` and `Replace ALL` with "" so the folder address is just the "MAP_FOLDER\MAP_NAME.blp"
  * save file.
-
  * select all entries (Ctrl+A) and copy (Ctrl+C).
-
  * open MS Excel and paste entries to column A1.
 
 open BulkRenameUtility:
  * Action menu // Jump To Path // enter "C:/WotLK/World/minimaps/Draenor/" now you should see all the .blp files in the Bulk Rename Utility
-
  * select all .blp's(Ctrl+A) and replace(3) Replace "map" With "Draenor"
-
  * click Rename button then click ok, wait then close Bulk Rename Utility.
 
 ----------------------------------------------------------------------------------------------------------------------
 
 go to folder C:/WoD/World/minimaps/.
  * open command prompt in same folder and type "dir /a-d /b /s > z2.txt"
-
  * a new file will appear z2.txt
-
  * open z2.txt and select all (Ctrl+A) and copy all (Ctrl+C)
-
  * delete first to data lines
-
  * use  ctrl+H Replace "x:\xxx\xxx\xxx\" `long folder address` and replace ALL with "" so the address is just the "MAP_NAME.blp"
 and copy all lines (Ctrl+C)
-
  * go back to MS Excel window and add those lines to column B1
-
  * then copy BOTH columns (CTRL+A)
-
  * open C:/WotLK/Textures/Minimap/md5translate.trs with note pad.
-
  * Paste those 2 columns after line "dir: Dreanor" . no gaps.
-
  * save md5translate.TRS
-
  * DELETE z1.txt and z2.txt
 
 ----------------------------------------------------------------------------------------------------------------------

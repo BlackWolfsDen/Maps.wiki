@@ -28,14 +28,12 @@ After:
 ![](http://i.imgur.com/hKXFrXq.png)
 
 ----------------------------------------------------------------------------------------------------------------------
-Rename your custom map patch to patch-4 and save to c:/world of warcraft/data/ folder.
-open c:/world of warcraft/data/patch-4 and create a folder named "DBFilesClient" 
-inside it and save the patch.
-Now create 2 folders on your c: drive.
+Ok by now you should have a patch named patch-4 in your c:/world of warcraft 335/data/ folder.
+Now create 2 empty folders on your c: drive.
 
- * 1 temporary folder called C:/WoD
+ * 1 temporary folder called C:/WoD/
 
- * 1 temporary folder called C:/Wotlk
+ * 1 temporary folder called C:/Wotlk/
 
 ----------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------
@@ -70,7 +68,7 @@ i will use Draenor as an example:
 "1116,"Draenor",0,8404573,1,"Draenor",,,,,,,,,,,,,,,,0xFF01FE,0,"",,,,,,,,,,,,,,,,0xFF01FC,"",,,,,,,,,,,,,,,,0xFF01FC,360,1.0,0,0.0,0.0,-1,0x2,0x0,0x0,"
 
 entry id 1116 is for Draenor. this id is the WoD map id. rather than changing everything over to id 900 like Anthony says in his tutorial i will leave everything using this map id instead. so remember this map id (1116).
-
+if you added this line with id 900 like Anthony stated in his tutorial then change it to 1116.
 now copy the entry 1116 to your clipboard(Ctrl+C).
 now convert C:/WotlK/Map.dbc to a cvs file and open it up in notepad. scroll to the bottom and add entry 1116. close Map.dbc.cvs.
 Open the C:/WotlK/Map.dbc.cvs with MS Excel and scroll to the new entry at the bottom and confirm the data lines up wwith the Wotlk map entries.
@@ -82,7 +80,7 @@ convert C:/Map.dbc.cvs back into a dbc file.
 
 ----------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------
-NOW extracting everything that deals with the map id you want.(1116)
+NOW extracting everything that deals with the map id you want.(1116-Draenor)
 ----------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------
 
@@ -94,7 +92,7 @@ copy this entry to your clipboard.
 now convert C:/WotlK/WorldMapContinent.dbc to a cvs and add this entry at the bottom and save.
 now open the C:/WotlK/WorldMapContinent.dbc.cvs with MS Excel and verify the data lines up properly with the Wotlk data entries.
 
-It should look like this now:
+It should look something like this now:
 "13,1116,0,0,0,0,0.0,0.0,1.0,-4771.0,-6276.0,11630.0,10120.0,0,"
 
 In Excel save the file as a cvs (comma delimited).
@@ -129,6 +127,7 @@ Examples:
  + 91009,1116,7332,"Ashran Alliance Faction Hub",-3625.0,-4312.5,3908.33300781,3450.0,-1,0,978,0x0,0,0,
  + 91011,1116,7333,"Ashran Horde Faction Hub",-3589.58398438,-4389.58398438,5541.66601563,5008.33300781,-1,0,978,0x0,0,0,
 
+about 21 entries for Draenor.
 convert C:/WotlK/WorldMapArea.dbc to a cvs and open. now scroll to the bottom and add these entries and save.
 now open C:/WotlK/WorldMapArea.dbc.cvs with MS Excel and edit/verify new entries line up properly with Wotlk Entries.
 In Excel save the file as a cvs (comma delimited).
@@ -143,11 +142,11 @@ column 3 may be recursive so go line by line of each map id (1116) and verify co
 extracted entries . if column 3 entry was not extracted then find it and extract it with the rest. 
 missing entries WILL cause client to crash when player enters the missing entry area. i.e entry gets recursive call from column 3 but entry doesnt exsist.
 so go thru and triple check that you have extracted EVERY entry that has map id (1116) in column 2.
-
-convert C:/WotlK/AreaTable.dbc to a cvs and open. now scroll to the bottom and ALL add these entries and save.
-now open C:/WotlK/AreaTable.dbc.cvs with MS Excel and edit/verify new entries line up properly with Wotlk Entries.
+I found 534 entries.
+convert C:/WotlK/DBFilesClient/AreaTable.dbc to a cvs and open. now scroll to the bottom and ALL add these entries and save.
+now open C:/WotlK/DBFilesClient/AreaTable.dbc.cvs with MS Excel and edit/verify new entries line up properly with Wotlk Entries.
 In Excel save the file as a cvs (comma delimited).
-convert C:/WotlK/AreaTable.dbc.cvs back into a dbc file.
+convert C:/WotlK/DBFilesClient/AreaTable.dbc.cvs back into a dbc file.
 
 now go back to your custom map patch you downloaded from Anthony's Toolbox open it and add these 4 files to the DBFilesClient folder you created in it.
  * C:/WotlK/AreaTable.dbc

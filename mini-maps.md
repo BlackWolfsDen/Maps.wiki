@@ -112,7 +112,7 @@ and copy all lines (Ctrl+C)
 
 now copy ALL minimaps blp files form C:/WotLK/WORLD/Minimaps/Draenor/ and save with md5translate.TRS file in C:/WotLK/Texture/Minimaps/.
 
-now add the 2 folders in "C:/WotLK/" (DBFilesClient, Textures and WORLD) to the patch patch-4.mpq in your C:/world of warcraft WotlK/data/ folder.
+now add the 2 folders in "C:/WotLK/" (Textures and WORLD) to the patch patch-4.mpq in your C:/world of warcraft WotlK/data/ folder.
 
 close the patch-4.mpq
 

@@ -63,12 +63,11 @@ open C:/WotLK/World/minimaps/md5translate.trs with note pad.
 go to folder C:/WotLK/World/minimaps/.
  * open command prompt in same folder and type "dir /a-d /b /s > z1.txt
  * a new file will appear z1.txt
+ * copy ALL .blp files to C:/WotLK/Textures/minimap/
 
 open file z1.txt
  * delete first useless data lines.
-
  * use  ctrl+H Replace "x:\xxx\xxx\xxx\" `long folder address` and `Replace ALL` with "" so the folder address is just the "MAP_FOLDER\MAP_NAME.blp"
-
  * save file.
 
  * select all entries (Ctrl+A) and copy (Ctrl+C).

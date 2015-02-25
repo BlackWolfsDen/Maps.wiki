@@ -51,7 +51,7 @@ open CASCExplorer.exe.xml:
 
 run CASCExplorer pointing to your WoD .exe
 
- * navigate /Textures/minimaps/Draenor/
+ * navigate /World/minimaps/Draenor/
  * extract Draenor folder to your folder(C:/WotLK/).
 
 open C:/WotLK/World/minimaps/md5translate.trs with note pad.
